@@ -1,5 +1,7 @@
 # SyncRanker MCP Starter
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-webdesign30-syncranker-mcp-starter-f65e9a32/badge.svg)](https://www.tensorblock.co/mcp/servers/github-webdesign30-syncranker-mcp-starter-f65e9a32)
+
 Official MCP configuration templates and **zero-credit WordPress SEO workflows** for **Claude Code**, **Claude Desktop**, **Cursor**, **Windsurf**, and **Antigravity IDE**.
 
 Connect WordPress sites and live **Google Search Console (GSC)** data directly to your AI coding agent in 60 seconds — with **zero per-article SaaS token markups** in Bring-Your-Own-Agent (`byo_agent`) mode.
