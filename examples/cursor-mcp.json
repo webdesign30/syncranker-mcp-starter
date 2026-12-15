@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "syncranker": {
+      "url": "https://syncranker-mcp-492605276520.us-central1.run.app/sse",
+      "headers": {
+        "Authorization": "Bearer sr_live_YOUR_API_KEY_HERE"
+      }
+    }
+  }
+}
